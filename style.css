@@ -1,0 +1,20 @@
+*{box-sizing:border-box;margin:0}
+body{background:radial-gradient(circle at 50% 0,#c4153b,#4a0418 75%) fixed;color:#14402a;font:600 14px Nunito,sans-serif;padding:14px}
+h1{font:700 clamp(26px,5vw,44px) 'Cinzel Decorative',serif;text-align:center;color:#fff8ec;margin-bottom:12px}
+main{display:flex;flex-direction:column;align-items:center;gap:18px}
+canvas{width:min(100%,620px);border:8px solid transparent;border-radius:24px;background:repeating-linear-gradient(45deg,#c4153b 0 12px,#fff 12px 24px) border-box;box-shadow:0 20px 60px #0007;touch-action:none;cursor:pointer}
+aside{width:min(100%,1000px);display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:12px}
+section{background:#fffaf1;border:3px solid #17603a;border-radius:20px;padding:12px 14px;box-shadow:0 8px 20px #0004}
+section:first-child{grid-column:1/-1}
+h2{font:700 16px 'Cinzel Decorative',serif;color:#a50f30;margin-bottom:8px}
+.row{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:6px}
+button{font:inherit;color:#14402a;background:#fff;border:2px solid #17603a66;border-radius:22px;padding:8px 13px;cursor:pointer;box-shadow:0 4px 0 #17603a33;transition:transform .15s,box-shadow .15s}
+button:hover{transform:translateY(-3px) scale(1.06);box-shadow:0 8px 14px #0003}
+button:active{transform:scale(.9)}
+button[aria-pressed=true]{background:#17603a;border-color:#17603a;color:#fff;animation:pop .35s}
+@keyframes pop{50%{transform:scale(1.18)}}
+.swatch{width:34px;height:34px;padding:0;border-radius:50%}
+.swatch[aria-pressed=true]{outline:3px solid #14402a;outline-offset:2px}
+input[type=range]{width:100%;accent-color:#a50f30}
+label{display:block;margin-top:6px}
+@media (prefers-reduced-motion:reduce){button{animation:none!important;transition:none}}
